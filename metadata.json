@@ -1,0 +1,5 @@
+{
+  "name": "Smart Traffic Signal Manager",
+  "description": "An AI-powered traffic management system that optimizes signal timings based on real-time vehicle and pedestrian density using Gemini.",
+  "requestFramePermissions": []
+}
